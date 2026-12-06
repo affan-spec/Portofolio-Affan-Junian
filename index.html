@@ -3,14 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Affan Junian Tidiya H. — Portofolio</title>
+  <meta name="description" content="Portofolio Affan Junian Tidiya H — Web Developer, Photography & Color Grading, Digital Creator." />
+  <title>Affan Junian Tidiya H — Portofolio</title>
 
   <!-- Google Fonts: Anton (Display), Great Vibes (Script), Plus Jakarta Sans (Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Font Awesome & Devicon untuk Ikon Skill & Kontak -->
+  <!-- Font Awesome & Devicon -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 
@@ -18,72 +19,68 @@
 </head>
 <body>
 
-  <!-- Ambient Cursor Spotlight -->
+  <!-- Subtle Film Grain & Ambient Cursor Spotlight -->
+  <div class="noise-overlay" aria-hidden="true"></div>
   <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
 
   <!-- Indikator Progres Scroll Atas -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Navigasi Melayang dengan Active Scrollspy -->
+  <!-- Navigasi Melayang dengan Sliding Gliding Pill -->
   <nav class="floating-nav" aria-label="Navigasi Utama">
-    <a href="#hero" class="nav-link active">Home</a>
-    <a href="#about" class="nav-link">About</a>
-    <a href="#skills" class="nav-link">Skills</a>
-    <a href="#projects" class="nav-link">Projects</a>
-    <a href="#connect" class="nav-link">Connect</a>
+    <a href="#hero" class="nav-brand" aria-label="Kembali ke atas">AJ<span>.</span></a>
+    <div class="nav-links" id="nav-links">
+      <span class="nav-glider" id="nav-glider" aria-hidden="true"></span>
+      <a href="#hero" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#connect" class="nav-link">Connect</a>
+    </div>
   </nav>
 
   <!-- ================= 1. HERO SECTION ================= -->
   <header id="hero" class="hero-section" data-depth-stage>
     <!-- Layer 1: Background Utama B&W -->
-    <div class="hero-bg" data-depth="0.015" style="background-image: url('assets/bg-utama.jpg');"></div>
+    <div class="hero-bg" data-depth="0.014" style="background-image: url('assets/bg-utama.jpg');"></div>
     <div class="hero-overlay"></div>
-
-    <!-- Metadata Pojok Bawah -->
-    <a href="mailto:affanjunian011@gmail.com" class="corner-meta bottom-left">affanjunian011@gmail.com</a>
-    <a href="#about" class="corner-meta bottom-right scroll-cue" aria-label="Scroll ke bawah">
-      <span>SCROLL</span>
-      <i class="fa-solid fa-arrow-down-long"></i>
-    </a>
+    <div class="hero-beam" aria-hidden="true"></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
 
     <!-- Layer 2: Teks Raksasa di Belakang Subjek -->
-    <div class="hero-typography" data-parallax data-depth="-0.03">
-      <h1 class="giant-title">AFFAN JUNIAN</h1>
+    <div class="hero-typography" data-parallax data-depth="-0.028">
+      <h1 class="giant-title hero-enter-title">AFFAN JUNIAN</h1>
     </div>
 
     <!-- Layer 3: Foto Cutout di Depan Teks -->
-    <div class="hero-subject" data-depth="0.025">
+    <div class="hero-subject hero-enter-subject" data-depth="0.022">
       <img src="assets/affan-hero.png" alt="Affan Junian" onerror="this.style.opacity='0'" />
     </div>
 
     <!-- Layer 4: Teks Script di Depan -->
-    <span class="hero-script" data-depth="0.05">Portofolio</span>
+    <span class="hero-script hero-enter-script" data-depth="0.045">Portofolio</span>
   </header>
 
   <!-- ================= 2. ABOUT SECTION ================= -->
   <section id="about" class="dark-section about-section">
     <div class="luminous-arc" aria-hidden="true"></div>
 
-    <div class="container about-grid">
-      <!-- Foto Cutout dengan Outline Putih Otomatis -->
-      <div class="about-photo reveal">
-        <img src="assets/affan-about.png" alt="Affan Junian Tidiya H." class="sticker-white" onerror="this.style.opacity='0'" />
-      </div>
+    <div class="container about-bento">
+      <!-- Kolom Kiri: Teks Perkenalan Utama -->
+      <div class="about-content reveal" style="--delay: 0.06s;">
+        <h2 class="display-heading">
+          HELLO, I’M
+          <span class="text-blue block">AFFAN JUNIAN TIDIYA H</span>
+        </h2>
 
-      <!-- Teks Perkenalan -->
-      <div class="about-content reveal" style="--delay: 0.12s;">
-        <div class="role-pills" id="role-pills">
-          <button type="button" class="role-pill active" data-role="web">Web Developer</button>
+        <div class="role-pills" id="role-pills" role="tablist" aria-label="Fokus Keahlian">
+          <button type="button" class="role-pill active" data-role="all">Semua Fokus</button>
+          <button type="button" class="role-pill" data-role="web">Web Developer</button>
           <button type="button" class="role-pill" data-role="photo">Photography &amp; Grading</button>
           <button type="button" class="role-pill" data-role="creative">Digital Creator</button>
         </div>
 
-        <h2 class="display-heading">
-          HELLO, I’M
-          <span class="text-blue block">AFFAN JUNIAN TIDIYA H.</span>
-        </h2>
-
-        <div class="accent-quote-box">
+        <div class="accent-quote-box" id="about-bio">
           <p data-role-target="web">
             Saya memiliki ketertarikan besar pada dunia teknologi, khususnya web development. Saya menikmati proses merancang dan membangun website, mengeksplorasi ide, serta mengembangkan solusi digital melalui perpaduan logika dan kreativitas.
           </p>
@@ -95,6 +92,36 @@
           </p>
         </div>
       </div>
+
+      <!-- Kolom Kanan: Kartu Fokus Bidang Interaktif -->
+      <div class="about-pillars reveal" style="--delay: 0.16s;">
+        <article class="pillar-card" data-pillar="web">
+          <div class="pillar-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="pillar-body">
+            <span class="pillar-kicker">01 • DEVELOPMENT</span>
+            <h3>Web Development</h3>
+            <p>Membangun struktur antarmuka responsif hingga sistem backend dinamis berbasis PHP, MySQL, dan CodeIgniter4.</p>
+          </div>
+        </article>
+
+        <article class="pillar-card" data-pillar="photo">
+          <div class="pillar-icon"><i class="fa-solid fa-camera-retro"></i></div>
+          <div class="pillar-body">
+            <span class="pillar-kicker">02 • VISUAL STORYTELLING</span>
+            <h3>Photography &amp; Color Grading</h3>
+            <p>Eksplorasi komposisi, pencahayaan alami, serta tone sinematik melalui Lightroom dan Snapseed.</p>
+          </div>
+        </article>
+
+        <article class="pillar-card" data-pillar="creative">
+          <div class="pillar-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <div class="pillar-body">
+            <span class="pillar-kicker">03 • DIGITAL CRAFT</span>
+            <h3>Design &amp; Creative Execution</h3>
+            <p>Menggabungkan estetika visual dan logika pemrograman untuk menghadirkan karya digital yang fungsional.</p>
+          </div>
+        </article>
+      </div>
     </div>
     <div class="section-bottom-bar"></div>
   </section>
@@ -105,81 +132,114 @@
 
     <div class="container">
       <div class="section-header-row reveal">
-        <h2 class="display-heading">
-          PERSONAL <span class="text-blue underline-blue">SKILLS</span>
-        </h2>
-        <span class="interactive-hint"><i class="fa-solid fa-hand-pointer"></i> Klik kartu skill untuk detail</span>
+        <div>
+          <h2 class="display-heading">
+            PERSONAL <span class="text-blue underline-blue">SKILLS</span>
+          </h2>
+        </div>
+        <div class="header-actions">
+          <span class="interactive-hint"><i class="fa-solid fa-sliders"></i> Klik kartu skill untuk detail</span>
+          <button type="button" class="toggle-all-btn" id="toggle-all-skills" aria-pressed="false">
+            <i class="fa-solid fa-angles-down"></i>
+            <span>Buka Semua</span>
+          </button>
+        </div>
       </div>
 
       <div class="skills-layout">
         <!-- Kolom 1: Programming -->
-        <div class="skill-column reveal" style="--delay: 0.08s;">
-          <h3 class="skill-cat-title">Programming</h3>
+        <div class="skill-column reveal" style="--delay: 0.06s;">
+          <h3 class="skill-cat-title"><span class="cat-dot"></span> Programming</h3>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <i class="devicon-html5-plain colored skill-icon"></i>
-              <p><strong>HTML</strong> — Membuat struktur halaman web.</p>
+              <p><strong>HTML</strong> — Struktur halaman web semantik.</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Semantic markup, struktur SEO-friendly, dan fondasi layout responsif modern.</p>
-              <div class="skill-meter"><span style="--lvl: 92%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Semantic markup, struktur SEO-friendly, dan fondasi layout responsif modern.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 92%;"></span></div>
+                  <span class="skill-pct">92%</span>
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <i class="devicon-css3-plain colored skill-icon"></i>
-              <p><strong>CSS</strong> — Mengatur tampilan dan layout website.</p>
+              <p><strong>CSS</strong> — Tampilan, animasi &amp; layout responsif.</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Flexbox, CSS Grid, animasi keyframe, glassmorphism, dan desain adaptif multi-layar.</p>
-              <div class="skill-meter"><span style="--lvl: 90%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Flexbox, CSS Grid, animasi halus, glassmorphism, dan desain adaptif multi-layar.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 90%;"></span></div>
+                  <span class="skill-pct">90%</span>
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <i class="devicon-php-plain colored skill-icon"></i>
-              <p><strong>PHP</strong> — Mengembangkan logika backend.</p>
+              <p><strong>PHP</strong> — Pengembangan logika backend.</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Pengolahan form, autentikasi multi-level user, manajemen sesi, dan integrasi CRUD.</p>
-              <div class="skill-meter"><span style="--lvl: 85%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Pengolahan form, autentikasi multi-level user, manajemen sesi, dan integrasi CRUD.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 85%;"></span></div>
+                  <span class="skill-pct">85%</span>
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <i class="devicon-mysql-original colored skill-icon"></i>
-              <p><strong>MySQL</strong> — Mengelola dan menyimpan data.</p>
+              <p><strong>MySQL</strong> — Manajemen &amp; relasi basis data.</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Perancangan relasi tabel, query efisien, dan manajemen basis data aplikasi web.</p>
-              <div class="skill-meter"><span style="--lvl: 84%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Perancangan relasi tabel, query efisien, dan pengelolaan database aplikasi web.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 84%;"></span></div>
+                  <span class="skill-pct">84%</span>
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <i class="devicon-codeigniter-plain colored skill-icon"></i>
-              <p><strong>CodeIgniter4</strong> — Mengembangkan aplikasi berbasis MVC.</p>
+              <p><strong>CodeIgniter4</strong> — Aplikasi web berbasis MVC.</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Arsitektur Model-View-Controller, routing terstruktur, dan pengembangan sistem informasi.</p>
-              <div class="skill-meter"><span style="--lvl: 82%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Arsitektur Model-View-Controller, routing terstruktur, dan pengembangan sistem informasi.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 82%;"></span></div>
+                  <span class="skill-pct">82%</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Kolom 2: Editing & Data Processing -->
-        <div class="skill-column reveal" style="--delay: 0.16s;">
-          <h3 class="skill-cat-title">Editing</h3>
+        <div class="skill-column reveal" style="--delay: 0.14s;">
+          <h3 class="skill-cat-title"><span class="cat-dot"></span> Editing &amp; Visual</h3>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
@@ -188,8 +248,13 @@
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Tone curve, color grading sinematik, pengaturan pencahayaan, dan preset konsisten.</p>
-              <div class="skill-meter"><span style="--lvl: 91%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Tone curve, color grading sinematik, pengaturan pencahayaan, dan preset konsisten.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 91%;"></span></div>
+                  <span class="skill-pct">91%</span>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -200,48 +265,81 @@
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Selective adjustment, detail enhancement, dan retouching cepat berbasis mobile.</p>
-              <div class="skill-meter"><span style="--lvl: 88%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Selective adjustment, detail enhancement, dan retouching presisi berbasis mobile.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 88%;"></span></div>
+                  <span class="skill-pct">88%</span>
+                </div>
+              </div>
             </div>
           </div>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <span class="badge-icon canva">Canva</span>
-              <p><strong>Canva</strong> — Graphic Design &amp; Visual Content.</p>
+              <p><strong>Canva</strong> — Graphic Design &amp; Visual Content</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Layout presentasi, poster visual, tipografi kontras, dan aset grafis media sosial.</p>
-              <div class="skill-meter"><span style="--lvl: 90%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Layout presentasi, poster visual, tipografi kontras, dan aset grafis digital.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 90%;"></span></div>
+                  <span class="skill-pct">90%</span>
+                </div>
+              </div>
             </div>
           </div>
 
-          <h3 class="skill-cat-title mt-group">Data Processing</h3>
+          <h3 class="skill-cat-title mt-group"><span class="cat-dot"></span> Data Processing</h3>
 
           <div class="skill-card" tabindex="0" role="button" aria-expanded="false">
             <div class="skill-card-main">
               <span class="badge-icon excel"><i class="fa-solid fa-file-excel"></i></span>
-              <p><strong>Microsoft Excel</strong> — Data Processing &amp; Spreadsheet Management</p>
+              <p><strong>Microsoft Excel</strong> — Spreadsheet &amp; Data Management</p>
               <i class="fa-solid fa-chevron-down skill-chevron"></i>
             </div>
             <div class="skill-drawer">
-              <p class="skill-note">Pengolahan data terstruktur, rumus logika &amp; lookup, serta rekapitulasi laporan.</p>
-              <div class="skill-meter"><span style="--lvl: 86%;"></span></div>
+              <div class="skill-drawer-inner">
+                <p class="skill-note">Pengolahan data terstruktur, rumus logika &amp; lookup, serta rekapitulasi laporan.</p>
+                <div class="skill-meter-row">
+                  <div class="skill-meter"><span style="--lvl: 86%;"></span></div>
+                  <span class="skill-pct">86%</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
         <!-- Kolom 3: Galeri Fotografi 2x3 dengan Bracket Frame -->
-        <div class="photo-showcase reveal" style="--delay: 0.24s;">
+        <div class="photo-showcase reveal" style="--delay: 0.22s;">
           <div class="bracket-line left"></div>
           <div class="photo-grid">
-            <figure class="polaroid-frame" data-tilt><img src="assets/foto-1.jpg" alt="Karya Fotografi 1 — Siluet Senja" /></figure>
-            <figure class="polaroid-frame" data-tilt><img src="assets/foto-2.jpg" alt="Karya Fotografi 2 — Arsitektur Menara" /></figure>
-            <figure class="polaroid-frame" data-tilt><img src="assets/foto-3.jpg" alt="Karya Fotografi 3 — Perspektif Monokrom" /></figure>
-            <figure class="polaroid-frame" data-tilt><img src="assets/foto-4.jpg" alt="Karya Fotografi 4 — Cahaya Kanopi" /></figure>
-            <figure class="polaroid-frame" data-tilt><img src="assets/foto-5.jpg" alt="Karya Fotografi 5 — Gradasi Langit Jingga" /></figure>
-            <figure class="polaroid-frame" data-tilt><img src="assets/foto-6.jpg" alt="Karya Fotografi 6 — Nuansa Alam Teduh" /></figure>
+            <figure class="polaroid-frame" data-tilt>
+              <img src="assets/foto-1.jpg" alt="Karya Fotografi 1 — Siluet Senja" loading="lazy" />
+              <span class="polaroid-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </figure>
+            <figure class="polaroid-frame" data-tilt>
+              <img src="assets/foto-2.jpg" alt="Karya Fotografi 2 — Arsitektur Menara" loading="lazy" />
+              <span class="polaroid-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </figure>
+            <figure class="polaroid-frame" data-tilt>
+              <img src="assets/foto-3.jpg" alt="Karya Fotografi 3 — Perspektif Monokrom" loading="lazy" />
+              <span class="polaroid-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </figure>
+            <figure class="polaroid-frame" data-tilt>
+              <img src="assets/foto-4.jpg" alt="Karya Fotografi 4 — Cahaya Kanopi" loading="lazy" />
+              <span class="polaroid-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </figure>
+            <figure class="polaroid-frame" data-tilt>
+              <img src="assets/foto-5.jpg" alt="Karya Fotografi 5 — Gradasi Langit Jingga" loading="lazy" />
+              <span class="polaroid-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </figure>
+            <figure class="polaroid-frame" data-tilt>
+              <img src="assets/foto-6.jpg" alt="Karya Fotografi 6 — Nuansa Alam Teduh" loading="lazy" />
+              <span class="polaroid-zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+            </figure>
           </div>
           <div class="bracket-line right"></div>
         </div>
@@ -250,72 +348,94 @@
     <div class="section-bottom-bar"></div>
   </section>
 
-  <!-- ================= 4. BEST PROJECTS SECTION ================= -->
+  <!-- ================= 4. BEST PROJECTS SECTION (SAMBUNG & CISATU PEDIA) ================= -->
   <section id="projects" class="dark-section projects-section">
     <div class="luminous-arc" aria-hidden="true"></div>
 
     <div class="container">
       <div class="section-header-row reveal">
-        <h2 class="display-heading">
-          <span class="text-blue underline-blue">BEST</span> PROJECTS
-        </h2>
-        <span class="interactive-hint"><i class="fa-solid fa-sliders"></i> Pilih fitur SAMBUNG untuk eksplorasi</span>
+        <div>
+          <h2 class="display-heading">
+            <span class="text-blue underline-blue">BEST</span> PROJECTS
+          </h2>
+        </div>
+
+        <!-- Project Switcher Tabs -->
+        <div class="project-switcher" role="tablist" aria-label="Pilih Proyek Unggulan">
+          <button type="button" class="project-tab active" role="tab" aria-selected="true" data-project="sambung">
+            <span class="tab-num">01</span>
+            <span class="tab-name">SAMBUNG</span>
+            <span class="tab-badge">Best Project</span>
+          </button>
+          <button type="button" class="project-tab" role="tab" aria-selected="false" data-project="cisatu">
+            <span class="tab-num">02</span>
+            <span class="tab-name">CISATU PEDIA</span>
+            <span class="tab-badge">School Portal</span>
+          </button>
+        </div>
       </div>
 
-      <div class="projects-grid">
-        <!-- Kolom Kiri: Preview & Deskripsi SAMBUNG -->
-        <div class="project-preview-card reveal" data-tilt style="--delay: 0.08s;">
-          <div class="project-thumb">
-            <img src="assets/project-sambung.jpg" alt="Preview Website SAMBUNG" />
-            <span class="zoom-badge"><i class="fa-solid fa-expand"></i></span>
+      <div class="projects-grid" id="projects-stage">
+        <!-- Kolom Kiri: Browser Mockup dengan 4-Slide Swipeable Carousel -->
+        <div class="project-preview-card reveal" data-tilt style="--delay: 0.06s;">
+          <div class="browser-bar" aria-hidden="true">
+            <div class="browser-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="browser-url" id="project-browser-url">sambung-platform.web/beranda</span>
+            <span class="browser-counter" id="project-slide-counter">1 / 4</span>
           </div>
+
+          <div class="project-slider" id="project-slider" role="region" aria-label="Galeri Preview Proyek">
+            <div class="project-track" id="project-track">
+              <div class="project-slide">
+                <img src="assets/sambung-1.jpg" alt="SAMBUNG — Halaman Utama & Jelajahi Kegiatan" draggable="false" />
+              </div>
+              <div class="project-slide">
+                <img src="assets/sambung-2.jpg" alt="SAMBUNG — Peta Komunitas Interaktif" draggable="false" />
+              </div>
+              <div class="project-slide">
+                <img src="assets/sambung-3.jpg" alt="SAMBUNG — Mentoring Room & Event Sosial" draggable="false" />
+              </div>
+              <div class="project-slide">
+                <img src="assets/sambung-4.jpg" alt="SAMBUNG — Dasbor Dampak Saya" draggable="false" />
+              </div>
+            </div>
+
+            <!-- Tombol Navigasi Slide -->
+            <button type="button" class="slider-arrow prev" id="proj-prev" aria-label="Foto sebelumnya">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button type="button" class="slider-arrow next" id="proj-next" aria-label="Foto berikutnya">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+
+            <!-- Dots Indikator & Tombol Zoom -->
+            <div class="slider-controls">
+              <div class="slider-dots" id="proj-dots" role="tablist" aria-label="Pilih foto preview proyek">
+                <button type="button" class="slider-dot active" data-slide="0" aria-label="Foto 1"></button>
+                <button type="button" class="slider-dot" data-slide="1" aria-label="Foto 2"></button>
+                <button type="button" class="slider-dot" data-slide="2" aria-label="Foto 3"></button>
+                <button type="button" class="slider-dot" data-slide="3" aria-label="Foto 4"></button>
+              </div>
+              <button type="button" class="zoom-badge" id="proj-zoom-btn" title="Perbesar foto" aria-label="Perbesar foto">
+                <i class="fa-solid fa-expand"></i>
+              </button>
+            </div>
+          </div>
+
           <div class="project-desc-box">
-            <p>
+            <p id="project-description">
               <strong class="text-blue">SAMBUNG</strong> merupakan platform komunitas lintas generasi yang menghubungkan masyarakat melalui pembelajaran dan aksi sosial. Dilengkapi fitur pencarian kegiatan dan mentor, peta komunitas, mentoring, ruang kegiatan, serta pemantauan kontribusi sosial melalui Dampak Saya.
             </p>
           </div>
         </div>
 
-        <!-- Kolom Tengah: Fitur Utama SAMBUNG (Interaktif) -->
-        <div class="project-features reveal" style="--delay: 0.16s;">
-          <h3 class="sub-display">SAMBUNG – MAIN FEATURES</h3>
+        <!-- Kolom Tengah: Fitur Utama Proyek (Interaktif) -->
+        <div class="project-features reveal" style="--delay: 0.14s;">
+          <h3 class="sub-display" id="project-features-heading">SAMBUNG – MAIN FEATURES</h3>
           <ul class="feature-list" id="feature-list">
-            <li class="feature-item active" tabindex="0"
-                data-title="Jelajahi"
-                data-tag="Discovery & Filter"
-                data-detail="Pengguna dapat menelusuri berbagai program komunitas, kelas keterampilan, serta mentor berpengalaman berdasarkan minat dan kategori kegiatan.">
-              <strong class="text-blue">Jelajahi</strong> – Menemukan kegiatan, komunitas, dan mentor.
-            </li>
-            <li class="feature-item" tabindex="0"
-                data-title="Peta Komunitas"
-                data-tag="Interactive Map"
-                data-detail="Menampilkan titik persebaran komunitas lokal, ruang belajar bersama, dan fasilitas sosial terdekat secara visual agar mudah dijangkau.">
-              <strong class="text-blue">Peta Komunitas</strong> – Melihat lokasi komunitas dan fasilitas sosial.
-            </li>
-            <li class="feature-item" tabindex="0"
-                data-title="Sambungkan"
-                data-tag="Smart Matching"
-                data-detail="Mempertemukan relawan, pelajar, dan mentor secara tepat sasaran berdasarkan keahlian yang dimiliki maupun dukungan yang dibutuhkan.">
-              <strong class="text-blue">Sambungkan</strong> – Menghubungkan pengguna berdasarkan skill dan kebutuhan.
-            </li>
-            <li class="feature-item" tabindex="0"
-                data-title="Mentoring Room"
-                data-tag="Collaborative Space"
-                data-detail="Ruang diskusi terarah antara mentor dan peserta untuk berbagi materi, konsultasi proyek, dan pendampingan berkelanjutan.">
-              <strong class="text-blue">Mentoring Room</strong> – Memfasilitasi komunikasi dan pembelajaran.
-            </li>
-            <li class="feature-item" tabindex="0"
-                data-title="Event"
-                data-tag="Social Action"
-                data-detail="Kalender agenda kegiatan sosial dan lokakarya lintas generasi lengkap dengan pendaftaran partisipan secara langsung.">
-              <strong class="text-blue">Event</strong> – Menemukan dan mengikuti kegiatan sosial.
-            </li>
-            <li class="feature-item" tabindex="0"
-                data-title="Dampak Saya"
-                data-tag="Impact Tracker"
-                data-detail="Dasbor ringkasan jam kontribusi sosial, riwayat kegiatan yang diikuti, serta jejak dampak positif pengguna di komunitas.">
-              <strong class="text-blue">Dampak Saya</strong> – Menampilkan kontribusi dan dampak pengguna.
-            </li>
+            <!-- Diisi & disinkronkan secara dinamis oleh JS -->
           </ul>
 
           <!-- Panel Detail Fitur Aktif -->
@@ -328,15 +448,21 @@
           </div>
         </div>
 
-        <!-- Kolom Kanan: Sertifikat & Quote -->
-        <div class="project-cert-col reveal" style="--delay: 0.24s;">
-          <div class="cert-wrapper" data-tilt>
+        <!-- Kolom Kanan: Sertifikat (SAMBUNG) / Project Specs Card (CISATU PEDIA) -->
+        <div class="project-cert-col reveal" style="--delay: 0.22s;">
+          <!-- Mode 1: Kartu Sertifikat untuk SAMBUNG -->
+          <div class="cert-wrapper" id="project-cert-card" data-tilt>
             <div class="paperclip" aria-hidden="true"></div>
-            <img src="assets/sertifikat.jpg" alt="Sertifikat Informatics Event 2.0" class="cert-img" />
+            <img src="assets/sertifikat.jpg" alt="Sertifikat Informatics Event 2.0" class="cert-img" loading="lazy" />
           </div>
-          <blockquote class="mandela-quote">
+
+          <!-- Mode 2: Kartu Spesifikasi & Tech Stack untuk CISATU PEDIA -->
+          <div class="" id="project-spec-card" data-tilt>
+          </div>
+
+          <blockquote class="mandela-quote" id="project-quote">
             <p><em>“I never lose. I either win or learn.”</em></p>
-            <footer>Nelson Mandela</footer>
+            <footer>— Nelson Mandela</footer>
           </blockquote>
         </div>
       </div>
@@ -351,6 +477,7 @@
 
     <div class="container connect-grid">
       <div class="connect-info reveal">
+        <span class="eyebrow-tag">04 / GET IN TOUCH</span>
         <h2 class="display-heading">
           LET'S <span class="text-blue underline-blue">CONNECT</span>
         </h2>
@@ -376,7 +503,7 @@
           </li>
           <li>
             <span class="contact-icon"><i class="fa-brands fa-github"></i></span>
-            <a href="https://github.com/affan-spec" target="_blank" rel="noopener">https://github.com/affan-spec</a>
+            <a href="https://github.com/affan-spec" target="_blank" rel="noopener">github.com/affan-spec</a>
           </li>
         </ul>
 
@@ -399,6 +526,7 @@
 
       <!-- Foto Cutout dengan Outline Biru Otomatis -->
       <div class="connect-photo reveal" style="--delay: 0.14s;">
+        <div class="photo-halo blue" aria-hidden="true"></div>
         <img src="assets/affan-connect.png" alt="Kontak Affan Junian" class="sticker-blue" onerror="this.style.opacity='0'" />
       </div>
     </div>
@@ -406,38 +534,63 @@
 
   <!-- ================= 6. THANK YOU CLOSING SECTION ================= -->
   <footer id="thankyou" class="hero-section thankyou-section" data-depth-stage>
-    <div class="hero-bg" data-depth="0.015" style="background-image: url('assets/bg-utama.jpg');"></div>
+    <div class="hero-bg" data-depth="0.014" style="background-image: url('assets/bg-utama.jpg');"></div>
     <div class="hero-overlay"></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
 
-    <div class="hero-typography" data-parallax data-depth="-0.03">
+    <div class="hero-typography" data-parallax data-depth="-0.028">
       <h2 class="giant-title">THANK YOU</h2>
     </div>
 
-    <div class="hero-subject thankyou-subject" data-depth="0.025">
+    <div class="hero-subject thankyou-subject" data-depth="0.022">
       <img src="assets/affan-thankyou.png" alt="Thank You Affan Junian" onerror="this.style.opacity='0'" />
+    </div>
+
+    <div class="footer-bar">
+      <span>© 2026 Affan Junian Tidiya H.</span>
+      <a href="#hero" class="back-top-btn" aria-label="Kembali ke atas">
+        <span>Back to Top</span>
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
     </div>
   </footer>
 
   <!-- Toast Notifikasi -->
   <div id="toast" class="toast" role="status" aria-live="polite">Email berhasil disalin!</div>
 
-  <!-- Lightbox Modal Lengkap dengan Navigasi -->
+  <!-- Lightbox Modal Lengkap dengan Navigasi & Counter -->
   <div id="lightbox" class="lightbox" aria-hidden="true">
     <button class="lightbox-close" id="lb-close" aria-label="Tutup">&times;</button>
     <button class="lightbox-nav prev" id="lb-prev" aria-label="Sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
     <div class="lightbox-stage">
       <img id="lightbox-img" src="" alt="Preview" />
-      <p id="lightbox-caption" class="lightbox-caption"></p>
+      <div class="lightbox-meta">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <span id="lightbox-counter" class="lightbox-counter">1 / 11</span>
+      </div>
     </div>
     <button class="lightbox-nav next" id="lb-next" aria-label="Berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
   </div>
 
   <script>
     const isPointerFine = window.matchMedia('(pointer: fine)').matches;
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // 1. Ambient Cursor Spotlight (Smooth Lerp)
+    // 1. Unified Smooth Physics Loop (Cursor Spotlight + 3D Depth Parallax)
     const cursorGlow = document.getElementById('cursor-glow');
-    if (isPointerFine && cursorGlow) {
+    const depthStages = Array.from(document.querySelectorAll('[data-depth-stage]')).map((stage) => ({
+      el: stage,
+      layers: Array.from(stage.querySelectorAll('[data-depth]')).map((layer) => ({
+        el: layer,
+        depth: parseFloat(layer.dataset.depth || '0'),
+        cx: 0,
+        cy: 0
+      })),
+      tx: 0,
+      ty: 0
+    }));
+
+    if (isPointerFine && !prefersReducedMotion) {
       let mouseX = window.innerWidth / 2;
       let mouseY = window.innerHeight / 2;
       let glowX = mouseX;
@@ -446,67 +599,110 @@
       window.addEventListener('mousemove', (e) => {
         mouseX = e.clientX;
         mouseY = e.clientY;
-        cursorGlow.style.opacity = '1';
+        if (cursorGlow) cursorGlow.style.opacity = '1';
       }, { passive: true });
 
-      const animateGlow = () => {
-        glowX += (mouseX - glowX) * 0.12;
-        glowY += (mouseY - glowY) * 0.12;
-        cursorGlow.style.transform = `translate3d(${glowX}px, ${glowY}px, 0) translate(-50%, -50%)`;
-        requestAnimationFrame(animateGlow);
-      };
-      requestAnimationFrame(animateGlow);
-    }
-
-    // 2. 3D Multi-Layer Mouse Parallax pada Hero & Thank You
-    if (isPointerFine) {
-      document.querySelectorAll('[data-depth-stage]').forEach((stage) => {
-        const layers = stage.querySelectorAll('[data-depth]');
-        stage.addEventListener('mousemove', (e) => {
-          const rect = stage.getBoundingClientRect();
-          const relX = (e.clientX - rect.left) / rect.width - 0.5;
-          const relY = (e.clientY - rect.top) / rect.height - 0.5;
-
-          layers.forEach((layer) => {
-            const depth = parseFloat(layer.dataset.depth || '0');
-            const moveX = relX * depth * 900;
-            const moveY = relY * depth * 650;
-            layer.style.setProperty('--mx', `${moveX}px`);
-            layer.style.setProperty('--my', `${moveY}px`);
-          });
+      depthStages.forEach((stageObj) => {
+        stageObj.el.addEventListener('mousemove', (e) => {
+          const rect = stageObj.el.getBoundingClientRect();
+          stageObj.tx = (e.clientX - rect.left) / rect.width - 0.5;
+          stageObj.ty = (e.clientY - rect.top) / rect.height - 0.5;
         }, { passive: true });
 
-        stage.addEventListener('mouseleave', () => {
-          layers.forEach((layer) => {
-            layer.style.setProperty('--mx', '0px');
-            layer.style.setProperty('--my', '0px');
-          });
+        stageObj.el.addEventListener('mouseleave', () => {
+          stageObj.tx = 0;
+          stageObj.ty = 0;
         });
       });
+
+      const physicsLoop = () => {
+        if (cursorGlow) {
+          glowX += (mouseX - glowX) * 0.1;
+          glowY += (mouseY - glowY) * 0.1;
+          cursorGlow.style.transform = `translate3d(${glowX.toFixed(1)}px, ${glowY.toFixed(1)}px, 0) translate(-50%, -50%)`;
+        }
+
+        depthStages.forEach((stageObj) => {
+          stageObj.layers.forEach((layerObj) => {
+            const targetX = stageObj.tx * layerObj.depth * 880;
+            const targetY = stageObj.ty * layerObj.depth * 620;
+            layerObj.cx += (targetX - layerObj.cx) * 0.085;
+            layerObj.cy += (targetY - layerObj.cy) * 0.085;
+            layerObj.el.style.setProperty('--mx', `${layerObj.cx.toFixed(2)}px`);
+            layerObj.el.style.setProperty('--my', `${layerObj.cy.toFixed(2)}px`);
+          });
+        });
+
+        requestAnimationFrame(physicsLoop);
+      };
+      requestAnimationFrame(physicsLoop);
     }
 
-    // 3. 3D Specular Tilt pada Kartu Project, Sertifikat & Polaroid
-    if (isPointerFine) {
+    // 2. Smooth 3D Tilt + Specular Glass Sheen pada Kartu
+    if (isPointerFine && !prefersReducedMotion) {
       document.querySelectorAll('[data-tilt]').forEach((card) => {
         card.addEventListener('mousemove', (e) => {
           const rect = card.getBoundingClientRect();
           const x = (e.clientX - rect.left) / rect.width;
           const y = (e.clientY - rect.top) / rect.height;
-          const rotateY = (x - 0.5) * 12;
-          const rotateX = (0.5 - y) * 12;
-          card.style.transform = `perspective(700px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
-        });
+          const rotateY = (x - 0.5) * 10;
+          const rotateX = (0.5 - y) * 10;
+          card.style.setProperty('--sheen-x', `${(x * 100).toFixed(1)}%`);
+          card.style.setProperty('--sheen-y', `${(y * 100).toFixed(1)}%`);
+          card.style.transition = 'transform 0.12s ease-out, box-shadow 0.25s ease';
+          card.style.transform = `perspective(800px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
+        }, { passive: true });
 
         card.addEventListener('mouseleave', () => {
+          card.style.transition = 'transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease';
           card.style.transform = '';
         });
       });
     }
 
-    // 4. Scroll Progress Bar & Active Section Scrollspy
+    // 3. Skill Card Cursor Hover Spotlight
+    if (isPointerFine) {
+      document.querySelectorAll('.skill-card').forEach((card) => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--spot-x', `${e.clientX - rect.left}px`);
+          card.style.setProperty('--spot-y', `${e.clientY - rect.top}px`);
+        }, { passive: true });
+      });
+    }
+
+    // 4. Sliding Gliding Pill & Scrollspy
     const progressBar = document.getElementById('scroll-progress');
-    const sections = document.querySelectorAll('header[id], section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('header[id], section[id], footer[id]');
+    const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+    const navGlider = document.getElementById('nav-glider');
+    const heroTitle = document.querySelector('#hero [data-parallax]');
+
+    const moveNavGlider = (activeLink) => {
+      if (!navGlider || !activeLink) return;
+      navGlider.style.width = `${activeLink.offsetWidth}px`;
+      navGlider.style.transform = `translateX(${activeLink.offsetLeft}px)`;
+    };
+
+    const setActiveNav = (targetHref) => {
+      let matchedLink = null;
+      navLinks.forEach((link) => {
+        const isMatch = link.getAttribute('href') === targetHref;
+        link.classList.toggle('active', isMatch);
+        if (isMatch) matchedLink = link;
+      });
+      if (matchedLink) moveNavGlider(matchedLink);
+    };
+
+    window.addEventListener('load', () => {
+      const currentActive = document.querySelector('.nav-link.active') || navLinks[0];
+      moveNavGlider(currentActive);
+    });
+
+    window.addEventListener('resize', () => {
+      const currentActive = document.querySelector('.nav-link.active') || navLinks[0];
+      moveNavGlider(currentActive);
+    }, { passive: true });
 
     const updateScrollUI = () => {
       const scrollTop = window.scrollY;
@@ -514,21 +710,20 @@
       const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
       progressBar.style.width = `${progress}%`;
 
-      const heroTitle = document.querySelector('#hero [data-parallax]');
-      if (heroTitle && scrollTop < window.innerHeight) {
-        heroTitle.style.setProperty('--sy', `${scrollTop * 0.16}px`);
+      if (heroTitle && scrollTop < window.innerHeight && !prefersReducedMotion) {
+        heroTitle.style.setProperty('--sy', `${(scrollTop * 0.15).toFixed(1)}px`);
       }
     };
 
     window.addEventListener('scroll', updateScrollUI, { passive: true });
+    updateScrollUI();
 
     const navObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           const id = entry.target.getAttribute('id');
-          navLinks.forEach((link) => {
-            link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
-          });
+          const targetHref = id === 'thankyou' ? '#connect' : `#${id}`;
+          setActiveNav(targetHref);
         }
       });
     }, { rootMargin: '-40% 0px -45% 0px' });
@@ -543,13 +738,14 @@
           revealObserver.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.1 });
 
     document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
 
-    // 6. About Role Pills Highlighter
+    // 6. About Role Pills Filter (Sync Bio + Pillar Cards)
     const rolePills = document.querySelectorAll('.role-pill');
     const roleParagraphs = document.querySelectorAll('[data-role-target]');
+    const pillarCards = document.querySelectorAll('[data-pillar]');
 
     rolePills.forEach((pill) => {
       pill.addEventListener('click', () => {
@@ -558,16 +754,44 @@
         const targetRole = pill.dataset.role;
 
         roleParagraphs.forEach((p) => {
-          p.classList.toggle('highlighted', p.dataset.roleTarget === targetRole);
+          if (targetRole === 'all') {
+            p.classList.remove('dimmed', 'highlighted');
+          } else {
+            const isMatch = p.dataset.roleTarget === targetRole;
+            p.classList.toggle('highlighted', isMatch);
+            p.classList.toggle('dimmed', !isMatch);
+          }
+        });
+
+        pillarCards.forEach((card) => {
+          if (targetRole === 'all') {
+            card.classList.remove('dimmed', 'active-pillar');
+          } else {
+            const isMatch = card.dataset.pillar === targetRole;
+            card.classList.toggle('active-pillar', isMatch);
+            card.classList.toggle('dimmed', !isMatch);
+          }
         });
       });
     });
 
-    // 7. Interactive Skill Card Accordion
-    document.querySelectorAll('.skill-card').forEach((card) => {
+    // 7. Interactive Skill Card Accordion + Buka/Tutup Semua
+    const skillCards = Array.from(document.querySelectorAll('.skill-card'));
+    const toggleAllBtn = document.getElementById('toggle-all-skills');
+
+    const syncToggleAllState = () => {
+      if (!toggleAllBtn) return;
+      const allOpen = skillCards.every((c) => c.classList.contains('open'));
+      toggleAllBtn.setAttribute('aria-pressed', String(allOpen));
+      toggleAllBtn.querySelector('span').textContent = allOpen ? 'Tutup Semua' : 'Buka Semua';
+      toggleAllBtn.querySelector('i').className = allOpen ? 'fa-solid fa-angles-up' : 'fa-solid fa-angles-down';
+    };
+
+    skillCards.forEach((card) => {
       const toggleSkill = () => {
         const isOpen = card.classList.toggle('open');
         card.setAttribute('aria-expanded', String(isOpen));
+        syncToggleAllState();
       };
       card.addEventListener('click', toggleSkill);
       card.addEventListener('keydown', (e) => {
@@ -578,27 +802,385 @@
       });
     });
 
-    // 8. Interactive SAMBUNG Feature Explorer
-    const featureItems = document.querySelectorAll('.feature-item');
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        const shouldOpen = !skillCards.every((c) => c.classList.contains('open'));
+        skillCards.forEach((card) => {
+          card.classList.toggle('open', shouldOpen);
+          card.setAttribute('aria-expanded', String(shouldOpen));
+        });
+        syncToggleAllState();
+      });
+    }
+
+    // 8. Data Proyek (SAMBUNG & CISATU PEDIA) + Switcher + 4-Photo Slider + Feature Explorer
+    const PROJECTS_DATA = {
+      sambung: {
+        heading: 'SAMBUNG – MAIN FEATURES',
+        descriptionHTML: '<strong class="text-blue">SAMBUNG</strong> merupakan platform komunitas lintas generasi yang menghubungkan masyarakat melalui pembelajaran dan aksi sosial. Dilengkapi fitur pencarian kegiatan dan mentor, peta komunitas, mentoring, ruang kegiatan, serta pemantauan kontribusi sosial melalui Dampak Saya.',
+        rightMode: 'cert',
+        quoteHTML: '<p><em>“I never lose. I either win or learn.”</em></p><footer>— Nelson Mandela</footer>',
+        slides: [
+          {
+            src: 'assets/sambung-1.jpg',
+            alt: 'SAMBUNG — Halaman Utama & Jelajahi Kegiatan',
+            url: 'sambung-platform.web/beranda'
+          },
+          {
+            src: 'assets/sambung-2.jpg',
+            alt: 'SAMBUNG — Peta Komunitas Interaktif',
+            url: 'sambung-platform.web/peta'
+          },
+          {
+            src: 'assets/sambung-3.jpg',
+            alt: 'SAMBUNG — Mentoring Room & Event Sosial',
+            url: 'sambung-platform.web/mentoring'
+          },
+          {
+            src: 'assets/sambung-4.jpg',
+            alt: 'SAMBUNG — Dasbor Dampak Saya',
+            url: 'sambung-platform.web/dampak'
+          }
+        ],
+        features: [
+          {
+            num: '01',
+            title: 'Jelajahi',
+            short: 'Menemukan kegiatan, komunitas, dan mentor.',
+            tag: 'Discovery & Filter',
+            detail: 'Pengguna dapat menelusuri berbagai program komunitas, kelas keterampilan, serta mentor berpengalaman berdasarkan minat dan kategori kegiatan.'
+          },
+          {
+            num: '02',
+            title: 'Peta Komunitas',
+            short: 'Melihat lokasi komunitas dan fasilitas sosial.',
+            tag: 'Interactive Map',
+            detail: 'Menampilkan titik persebaran komunitas lokal, ruang belajar bersama, dan fasilitas sosial terdekat secara visual agar mudah dijangkau.'
+          },
+          {
+            num: '03',
+            title: 'Sambungkan',
+            short: 'Menghubungkan pengguna berdasarkan skill dan kebutuhan.',
+            tag: 'Smart Matching',
+            detail: 'Mempertemukan relawan, pelajar, dan mentor secara tepat sasaran berdasarkan keahlian yang dimiliki maupun dukungan yang dibutuhkan.'
+          },
+          {
+            num: '04',
+            title: 'Mentoring Room',
+            short: 'Memfasilitasi komunikasi dan pembelajaran.',
+            tag: 'Collaborative Space',
+            detail: 'Ruang diskusi terarah antara mentor dan peserta untuk berbagi materi, konsultasi proyek, dan pendampingan berkelanjutan.'
+          },
+          {
+            num: '05',
+            title: 'Event',
+            short: 'Menemukan dan mengikuti kegiatan sosial.',
+            tag: 'Social Action',
+            detail: 'Kalender agenda kegiatan sosial dan lokakarya lintas generasi lengkap dengan pendaftaran partisipan secara langsung.'
+          },
+          {
+            num: '06',
+            title: 'Dampak Saya',
+            short: 'Menampilkan kontribusi dan dampak pengguna.',
+            tag: 'Impact Tracker',
+            detail: 'Dasbor ringkasan jam kontribusi sosial, riwayat kegiatan yang diikuti, serta jejak dampak positif pengguna di komunitas.'
+          }
+        ]
+      },
+      cisatu: {
+        heading: 'CISATU PEDIA – MAIN FEATURES',
+        descriptionHTML: '<strong class="text-blue">CISATU PEDIA</strong> adalah website pusat informasi SMK Cibitung 1 yang menyajikan profil sekolah, fasilitas, direktori guru, serta dokumentasi kegiatan. Platform ini juga terintegrasi dengan pendaftaran online untuk event sekolah seperti CIFest dan Class Meeting.',
+        rightMode: 'spec',
+        quoteHTML: '<p><em>“Technology is best when it brings people together.”</em></p><footer>— Matt Mullenweg</footer>',
+        slides: [
+          {
+            src: 'assets/cisatu-1.jpg',
+            alt: 'CISATU PEDIA — Beranda & Profil SMK Cibitung 1',
+            url: 'cisatupedia.sch.id/beranda'
+          },
+          {
+            src: 'assets/cisatu-2.jpg',
+            alt: 'CISATU PEDIA — Fasilitas & Direktori Guru',
+            url: 'cisatupedia.sch.id/direktori'
+          },
+          {
+            src: 'assets/cisatu-3.jpg',
+            alt: 'CISATU PEDIA — Galeri Dokumentasi Kegiatan Sekolah',
+            url: 'cisatupedia.sch.id/dokumentasi'
+          },
+          {
+            src: 'assets/cisatu-4.jpg',
+            alt: 'CISATU PEDIA — Pendaftaran Online CIFest & Class Meeting',
+            url: 'cisatupedia.sch.id/registrasi-event'
+          }
+        ],
+        features: [
+          {
+            num: '01',
+            title: 'Profil Sekolah',
+            short: 'Informasi identitas, visi misi, dan kompetensi keahlian.',
+            tag: 'School Profile',
+            detail: 'Menampilkan gambaran lengkap SMK Cibitung 1 mulai dari sejarah singkat, visi misi, hingga informasi jurusan dan program unggulan.'
+          },
+          {
+            num: '02',
+            title: 'Fasilitas Sekolah',
+            short: 'Eksplorasi sarana belajar dan ruang praktik siswa.',
+            tag: 'Campus Facilities',
+            detail: 'Katalog visual laboratorium komputer, ruang praktik kejuruan, perpustakaan, dan fasilitas penunjang kegiatan siswa.'
+          },
+          {
+            num: '03',
+            title: 'Direktori Guru',
+            short: 'Daftar tenaga pendidik beserta bidang pengajaran.',
+            tag: 'Teacher Directory',
+            detail: 'Memudahkan siswa maupun pengunjung mengenal jajaran guru dan staf pengajar SMK Cibitung 1 secara terstruktur.'
+          },
+          {
+            num: '04',
+            title: 'Dokumentasi Kegiatan',
+            short: 'Arsip liputan dan galeri agenda sekolah.',
+            tag: 'Event Archive',
+            detail: 'Kumpulan dokumentasi foto berbagai kegiatan akademik, ekstrakurikuler, dan momen penting di lingkungan sekolah.'
+          },
+          {
+            num: '05',
+            title: 'Pendaftaran CIFest',
+            short: 'Registrasi online peserta & lomba Cisatu Festival.',
+            tag: 'Online Registration',
+            detail: 'Formulir pendaftaran digital untuk mempermudah pendataan peserta lomba dan pengunjung pada gelaran tahunan CIFest.'
+          },
+          {
+            num: '06',
+            title: 'Pendaftaran Class Meeting',
+            short: 'Alur registrasi pertandingan antar kelas yang praktis.',
+            tag: 'Event Management',
+            detail: 'Sistem pendaftaran tim kelas secara online untuk berbagai cabang perlombaan Class Meeting agar lebih tertib dan cepat.'
+          }
+        ]
+      }
+    };
+
+    let activeProjectKey = 'sambung';
+    let projSlideIndex = 0;
+
+    const projectsStage = document.getElementById('projects-stage');
+    const projectTabs = document.querySelectorAll('.project-tab');
+    const projectSlider = document.getElementById('project-slider');
+    const projectTrack = document.getElementById('project-track');
+    const projDots = Array.from(document.querySelectorAll('.slider-dot'));
+    const projBrowserUrl = document.getElementById('project-browser-url');
+    const projSlideCounter = document.getElementById('project-slide-counter');
+    const projectDescription = document.getElementById('project-description');
+    const projectFeaturesHeading = document.getElementById('project-features-heading');
+    const featureListEl = document.getElementById('feature-list');
+    const spotlightBox = document.getElementById('feature-spotlight');
     const spotlightTitle = document.getElementById('spotlight-title');
     const spotlightTag = document.getElementById('spotlight-tag');
     const spotlightDetail = document.getElementById('spotlight-detail');
+    const projectCertCard = document.getElementById('project-cert-card');
+    const projectSpecCard = document.getElementById('project-spec-card');
+    const projectQuote = document.getElementById('project-quote');
 
-    featureItems.forEach((item) => {
-      const activateFeature = () => {
-        featureItems.forEach((el) => el.classList.remove('active'));
-        item.classList.add('active');
-        spotlightTitle.textContent = item.dataset.title;
-        spotlightTag.textContent = item.dataset.tag;
-        spotlightDetail.textContent = item.dataset.detail;
-      };
-      item.addEventListener('click', activateFeature);
-      item.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-          e.preventDefault();
-          activateFeature();
-        }
+    const updateSpotlight = (feat, animate = true) => {
+      if (!feat) return;
+      if (animate) {
+        spotlightBox.classList.add('switching');
+        setTimeout(() => {
+          spotlightTitle.textContent = feat.title;
+          spotlightTag.textContent = feat.tag;
+          spotlightDetail.textContent = feat.detail;
+          spotlightBox.classList.remove('switching');
+        }, 140);
+      } else {
+        spotlightTitle.textContent = feat.title;
+        spotlightTag.textContent = feat.tag;
+        spotlightDetail.textContent = feat.detail;
+      }
+    };
+
+    const goToProjectSlide = (index, instant = false) => {
+      const currentData = PROJECTS_DATA[activeProjectKey];
+      const total = currentData.slides.length;
+      projSlideIndex = (index + total) % total;
+
+      projectTrack.style.transition = instant ? 'none' : 'transform 0.48s cubic-bezier(0.16, 1, 0.3, 1)';
+      projectTrack.style.transform = `translate3d(-${projSlideIndex * 100}%, 0, 0)`;
+
+      projDots.forEach((dot, idx) => {
+        dot.classList.toggle('active', idx === projSlideIndex);
       });
+
+      if (projBrowserUrl) {
+        projBrowserUrl.textContent = currentData.slides[projSlideIndex].url;
+      }
+      if (projSlideCounter) {
+        projSlideCounter.textContent = `${projSlideIndex + 1} / ${total}`;
+      }
+    };
+
+    const renderProject = (key, animate = true) => {
+      activeProjectKey = key;
+      const data = PROJECTS_DATA[key];
+
+      const applyContent = () => {
+        // 1. Update 4 slides
+        const slideEls = projectTrack.querySelectorAll('.project-slide');
+        data.slides.forEach((slide, idx) => {
+          if (slideEls[idx]) {
+            const img = slideEls[idx].querySelector('img');
+            img.src = slide.src;
+            img.alt = slide.alt;
+          }
+        });
+        goToProjectSlide(0, true);
+
+        // 2. Update Description & Heading
+        projectDescription.innerHTML = data.descriptionHTML;
+        projectFeaturesHeading.textContent = data.heading;
+
+        // 3. Render 6 Features
+        featureListEl.innerHTML = data.features.map((feat, idx) => `
+          <li class="feature-item ${idx === 0 ? 'active' : ''}" tabindex="0" data-feat-idx="${idx}">
+            <span class="feat-num">${feat.num}</span>
+            <span><strong class="text-blue">${feat.title}</strong> – ${feat.short}</span>
+          </li>
+        `).join('');
+
+        // Bind klik/keyboard untuk daftar fitur baru
+        const items = featureListEl.querySelectorAll('.feature-item');
+        items.forEach((item) => {
+          const activate = () => {
+            if (item.classList.contains('active')) return;
+            items.forEach((el) => el.classList.remove('active'));
+            item.classList.add('active');
+            const fIdx = parseInt(item.dataset.featIdx, 10);
+            updateSpotlight(data.features[fIdx], true);
+          };
+          item.addEventListener('click', activate);
+          item.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              activate();
+            }
+          });
+        });
+
+        updateSpotlight(data.features[0], false);
+
+        // 4. Toggle Kolom Kanan (Sertifikat vs Project Spec Card) & Quote
+        if (data.rightMode === 'cert') {
+          projectCertCard.classList.remove('hidden');
+          projectSpecCard.classList.add('hidden');
+        } else {
+          projectCertCard.classList.add('hidden');
+          projectSpecCard.classList.remove('hidden');
+        }
+        projectQuote.innerHTML = data.quoteHTML;
+      };
+
+      if (animate) {
+        projectsStage.classList.add('switching');
+        setTimeout(() => {
+          applyContent();
+          projectsStage.classList.remove('switching');
+        }, 180);
+      } else {
+        applyContent();
+      }
+    };
+
+    // Initial render SAMBUNG
+    renderProject('sambung', false);
+
+    // Event Switcher Tabs
+    projectTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetKey = tab.dataset.project;
+        if (targetKey === activeProjectKey) return;
+        projectTabs.forEach((t) => {
+          const isMatch = t === tab;
+          t.classList.toggle('active', isMatch);
+          t.setAttribute('aria-selected', String(isMatch));
+        });
+        renderProject(targetKey, true);
+      });
+    });
+
+    document.getElementById('proj-prev').addEventListener('click', (e) => {
+      e.stopPropagation();
+      goToProjectSlide(projSlideIndex - 1);
+    });
+
+    document.getElementById('proj-next').addEventListener('click', (e) => {
+      e.stopPropagation();
+      goToProjectSlide(projSlideIndex + 1);
+    });
+
+    projDots.forEach((dot) => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        goToProjectSlide(parseInt(dot.dataset.slide, 10));
+      });
+    });
+
+    // Touch Swipe & Mouse Drag untuk Slider Proyek
+    let isDraggingSlide = false;
+    let dragStartX = 0;
+    let dragDeltaX = 0;
+    let wasDragged = false;
+
+    const onDragStart = (clientX) => {
+      isDraggingSlide = true;
+      dragStartX = clientX;
+      dragDeltaX = 0;
+      wasDragged = false;
+      projectTrack.style.transition = 'none';
+    };
+
+    const onDragMove = (clientX) => {
+      if (!isDraggingSlide) return;
+      dragDeltaX = clientX - dragStartX;
+      if (Math.abs(dragDeltaX) > 8) wasDragged = true;
+      const width = projectSlider.offsetWidth || 1;
+      const offsetPct = (-projSlideIndex * 100) + (dragDeltaX / width) * 100;
+      projectTrack.style.transform = `translate3d(${offsetPct}%, 0, 0)`;
+    };
+
+    const onDragEnd = () => {
+      if (!isDraggingSlide) return;
+      isDraggingSlide = false;
+      const threshold = (projectSlider.offsetWidth || 300) * 0.18;
+      if (dragDeltaX < -threshold) {
+        goToProjectSlide(projSlideIndex + 1);
+      } else if (dragDeltaX > threshold) {
+        goToProjectSlide(projSlideIndex - 1);
+      } else {
+        goToProjectSlide(projSlideIndex);
+      }
+    };
+
+    projectSlider.addEventListener('touchstart', (e) => {
+      onDragStart(e.touches[0].clientX);
+    }, { passive: true });
+
+    projectSlider.addEventListener('touchmove', (e) => {
+      onDragMove(e.touches[0].clientX);
+    }, { passive: true });
+
+    projectSlider.addEventListener('touchend', onDragEnd);
+
+    projectSlider.addEventListener('mousedown', (e) => {
+      if (e.target.closest('button')) return;
+      onDragStart(e.clientX);
+    });
+
+    window.addEventListener('mousemove', (e) => {
+      if (isDraggingSlide) onDragMove(e.clientX);
+    }, { passive: true });
+
+    window.addEventListener('mouseup', () => {
+      if (isDraggingSlide) onDragEnd();
     });
 
     // 9. Toast Helper, Salin Email & Quick Message Form
@@ -615,9 +1197,16 @@
     document.querySelectorAll('.copy-btn').forEach((btn) => {
       btn.addEventListener('click', async () => {
         const text = btn.dataset.copy;
+        const icon = btn.querySelector('i');
         try {
           await navigator.clipboard.writeText(text);
           showToast(`Disalin: ${text}`);
+          btn.classList.add('copied');
+          icon.className = 'fa-solid fa-check';
+          setTimeout(() => {
+            btn.classList.remove('copied');
+            icon.className = 'fa-regular fa-copy';
+          }, 2000);
         } catch (err) {
           showToast('Gagal menyalin email');
         }
@@ -647,23 +1236,57 @@
       quickInput.value = '';
     });
 
-    // 10. Lightbox Interaktif (Prev / Next / Keyboard)
+    // 10. Dynamic Lightbox Interaktif (Mengikuti Proyek Aktif + Galeri Foto)
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
     const lightboxCaption = document.getElementById('lightbox-caption');
-    const galleryItems = Array.from(document.querySelectorAll('.polaroid-frame img, .project-thumb img, .cert-img'));
+    const lightboxCounter = document.getElementById('lightbox-counter');
+    let activeGalleryList = [];
     let currentIndex = 0;
 
-    const showImage = (index) => {
-      currentIndex = (index + galleryItems.length) % galleryItems.length;
-      const target = galleryItems[currentIndex];
-      lightboxImg.src = target.src;
-      lightboxCaption.textContent = target.alt || '';
-      lightbox.classList.add('active');
+    const getVisibleGalleryItems = () => {
+      const items = [
+        ...document.querySelectorAll('.polaroid-frame img'),
+        ...document.querySelectorAll('.project-slide img')
+      ];
+      if (!projectCertCard.classList.contains('hidden')) {
+        items.push(projectCertCard.querySelector('img'));
+      }
+      return items;
     };
 
-    galleryItems.forEach((img, idx) => {
-      img.addEventListener('click', () => showImage(idx));
+    const showImage = (index) => {
+      activeGalleryList = getVisibleGalleryItems();
+      currentIndex = (index + activeGalleryList.length) % activeGalleryList.length;
+      const target = activeGalleryList[currentIndex];
+      lightboxImg.src = target.src;
+      lightboxCaption.textContent = target.alt || '';
+      lightboxCounter.textContent = `${currentIndex + 1} / ${activeGalleryList.length}`;
+      lightbox.classList.add('active');
+      lightbox.setAttribute('aria-hidden', 'false');
+    };
+
+    const closeLightbox = () => {
+      lightbox.classList.remove('active');
+      lightbox.setAttribute('aria-hidden', 'true');
+    };
+
+    document.querySelectorAll('.polaroid-frame img, .project-slide img, .cert-img').forEach((img) => {
+      img.addEventListener('click', () => {
+        if (img.closest('.project-slider') && wasDragged) return;
+        const list = getVisibleGalleryItems();
+        const idx = list.indexOf(img);
+        if (idx !== -1) showImage(idx);
+      });
+    });
+
+    document.getElementById('proj-zoom-btn').addEventListener('click', (e) => {
+      e.stopPropagation();
+      const slideImgs = projectTrack.querySelectorAll('.project-slide img');
+      const activeImg = slideImgs[projSlideIndex];
+      const list = getVisibleGalleryItems();
+      const idx = list.indexOf(activeImg);
+      if (idx !== -1) showImage(idx);
     });
 
     document.getElementById('lb-prev').addEventListener('click', (e) => {
@@ -676,17 +1299,27 @@
       showImage(currentIndex + 1);
     });
 
-    document.getElementById('lb-close').addEventListener('click', () => {
-      lightbox.classList.remove('active');
-    });
+    document.getElementById('lb-close').addEventListener('click', closeLightbox);
 
     lightbox.addEventListener('click', (e) => {
-      if (e.target === lightbox) lightbox.classList.remove('active');
+      if (e.target === lightbox) closeLightbox();
     });
+
+    let touchStartX = 0;
+    lightbox.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    lightbox.addEventListener('touchend', (e) => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 45) {
+        showImage(diff > 0 ? currentIndex - 1 : currentIndex + 1);
+      }
+    }, { passive: true });
 
     document.addEventListener('keydown', (e) => {
       if (!lightbox.classList.contains('active')) return;
-      if (e.key === 'Escape') lightbox.classList.remove('active');
+      if (e.key === 'Escape') closeLightbox();
       if (e.key === 'ArrowLeft') showImage(currentIndex - 1);
       if (e.key === 'ArrowRight') showImage(currentIndex + 1);
     });
